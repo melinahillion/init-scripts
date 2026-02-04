@@ -6,7 +6,7 @@ wget --retry-on-http-error=429 https://marketplace.visualstudio.com/_apis/public
 wget --retry-on-http-error=429 https://marketplace.visualstudio.com/_apis/public/gallery/publishers/GitHub/vsextensions/copilot-chat/0.23.0/vspackage -O copilot-chat.vsix.gz
 
 # Disable extensionUnification
-sed -i 's/}/  "chat.extensionUnification.enabled": false\n}/'  ~/.local/share/code-server/User/settings.json
+sed -i 's/}/,\n  "chat.extensionUnification.enabled": false\n}/' ~/.local/share/code-server/User/settings.json
 
 # Install extensions
 gunzip copilot.vsix.gz 
